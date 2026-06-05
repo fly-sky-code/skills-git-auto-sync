@@ -1,0 +1,8 @@
+interface:
+  display_name: "Git 自动同步"
+  short_description: "安全地把主分支最新代码同步进当前功能分支，只同步+通知，遇冲突安全回滚。"
+  default_prompt: "在当前项目里运行 git-auto-sync，帮我把主分支最新代码同步进来。"
+
+policy:
+  # 允许 Codex 在任务匹配描述时自动调用；如只想手动 $git-auto-sync 触发，改为 false
+  allow_implicit_invocation: true
